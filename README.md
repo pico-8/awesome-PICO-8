@@ -169,6 +169,7 @@ How to install the font(s):
 - [LowRes NX](https://lowresnx.inutilis.com/) - Fantasy Console available on IOS, MacOS, Windows, Linux, and GameShell (BASIC code support)
 - [BeetPx](https://beetpx.dev/) - A TypeScript framework for pixel art browser games. Heavily inspired by PICO-8.
 - [fake-08](https://github.com/jtothebell/fake-08) - PICO-8 player/emulator for console homebrew.
+- [Picotron](https://www.lexaloffle.com/picotron.php) - A fantasy workstation by Lexaloffle, the creator of PICO-8.
 
 ### I Want to Contribute!
 
