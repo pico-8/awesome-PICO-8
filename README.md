@@ -172,6 +172,8 @@ How to install the font(s):
 - [fake-08](https://github.com/jtothebell/fake-08) - PICO-8 player/emulator for console homebrew.
 - [Picotron](https://www.lexaloffle.com/picotron.php) - A fantasy workstation by Lexaloffle, the creator of PICO-8.
 
+- [WASM-4](https://wasm4.org/) - Low-level fantasy game console powered by WebAssembly.
+
 ### I Want to Contribute!
 
 Great! :smiley:
