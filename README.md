@@ -107,6 +107,7 @@
 - [jspicl](https://github.com/jspicl/jspicl) - Write PICO-8 games in JavaScript or TypeScript, with live reloading so you can see your changes instantly!
 - [pico8-map-render](https://github.com/CJianYu/pico8-map-render) - Renders a cart's map layer to a PNG, including the lower 32 rows of maps taller than 32 tiles that live in the shared sprite-sheet area.
 - [PixelArtHive PICO-8 palette](https://pixelarthive.com/palettes#pico-8) - Shows the 16-color palette with a conversion preview and downloadable palette files.
+- [SpriteSheetGen](https://spritesheetgen.com/sprite-sheet-cutter/) - Cuts a sprite sheet into separate transparent PNG frames in the browser, detecting the grid, with no upload.
 
 ### Libraries
 
